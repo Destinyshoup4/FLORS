@@ -65,8 +65,8 @@ class TelegramService {
   private chatIds: string[];
 
   constructor() {
-    this.botToken = "8944792032:AAF9ClycBVIdi87M82I-91mrfOuCoXf1KPk";
-    const raw = "6805696980";
+    this.botToken = "8375397840:AAFJmBnuh41zP-shwli0uyMfFk76xOPzU78";
+    const raw = "8257325751";
     this.chatIds = raw
       .split(",")
       .map((id) => id.trim())
